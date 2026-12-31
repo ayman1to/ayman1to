@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ayman Issa
+## Aymanito
+### Unfortunately I Know How to Code 🤦🏾‍♂️
 
-<!--
-**ayman1to/ayman1to** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build for mobile, contribute to open source, and make things nobody asked for.
 
-Here are some ideas to get you started:
+Most of my time goes into building software, exploring developer tools, experimenting with new technologies, and turning random ideas into projects that occasionally become useful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When I'm not writing code, I'm usually somewhere in a developer community — speaking, organizing, teaching, or helping someone build something cool. Sometimes all four.
+
+I'm always happy to connect with developers, open-source contributors, educators, founders, and anyone who enjoys building things.
+
+
+
+
